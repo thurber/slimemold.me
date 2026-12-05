@@ -178,6 +178,21 @@ export default {
         flash: true,
     },
 
+    "cougar_hemitrichia_20261117": {
+        location: "Cougar Mountain Regional Wildland Park",
+        title: "hemitrichia",
+        description: `a type of slime mold`,
+        time: "2026-11-17T14:53:00",
+        lens: "Laowa Aksen 45mm f/2.8 1-5X Ultra Macro",
+        camera: "Fujifilm GFX100 II",
+        aperture: "f/4",
+        iso: 500,
+        exposure: "1/125 sec",
+        stack: 34,
+        teleconverter: false,
+        flash: true,
+    },
+
     "cougar_mtn_apollo": {
         location: "Cougar Mountain Regional Wildland Park",
         title: "parnassian butterfly",
@@ -442,6 +457,21 @@ export default {
         flash: false,
     },
 
+    "rocky_ford_garita_skipperling_20260602": {
+        location: "Rocky Ford",
+        title: "garita skipperling",
+        description: ``,
+        time: "2026-06-02T13:59:42",
+        lens: "Fujifilm GF 120mm f/4 Macro R LM OIS WR",
+        camera: "Fujifilm GFX100 II",
+        aperture: "f/8",
+        iso: 1250,
+        exposure: "1/800 sec",
+        stack: false,
+        teleconverter: false,
+        flash: false,
+    },
+
     "rocky_ford_large_marble_20260602": {
         location: "Rocky Ford",
         title: "large marble",
@@ -671,21 +701,6 @@ export default {
         flash: true,
     },
 
-    "taylor_river_violet_webcap_20261014": {
-        location: "Taylor River Trail",
-        title: "starspawn",
-        description: `violet webcap mushroom`,
-        time: "2026-10-14T13:05:33",
-        lens: "Laowa Aksen 45mm f/2.8 1-5X Ultra Macro",
-        camera: "Fujifilm GFX100 II",
-        aperture: "f/4",
-        iso: 500,
-        exposure: "1/125 sec",
-        stack: 63,
-        teleconverter: false,
-        flash: true,
-    },
-
     "teanaway_black_tipped_darner_20250719": {
         location: "Bean Creek Basin",
         title: "black-tipped darner",
@@ -849,6 +864,36 @@ export default {
         iso: 500,
         exposure: "1/125 sec",
         stack: 62,
+        teleconverter: false,
+        flash: true,
+    },
+
+    "union_millipede_20261125": {
+        location: "Union Bay Natural Area",
+        title: "millipede",
+        description: ``,
+        time: "2026-11-25T13:56:50",
+        lens: "Laowa Aksen 45mm f/2.8 1-5X Ultra Macro",
+        camera: "Fujifilm GFX100 II",
+        aperture: "f/4",
+        iso: 80,
+        exposure: "1/160 sec",
+        stack: false,
+        teleconverter: false,
+        flash: true,
+    },
+
+    "wallace_falls_amanita_20261023": {
+        location: "Wallace Falls State Park",
+        title: "amanita",
+        description: ``,
+        time: "2026-10-23T14:13:14",
+        lens: "Laowa Aksen 45mm f/2.8 1-5X Ultra Macro",
+        camera: "Fujifilm GFX100 II",
+        aperture: "f/4",
+        iso: 500,
+        exposure: "1/125 sec",
+        stack: 50,
         teleconverter: false,
         flash: true,
     },
