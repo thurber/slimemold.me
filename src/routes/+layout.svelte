@@ -1,10 +1,10 @@
 <script>
 	import '../app.css';
 	
-    import { photomode } from "$lib/stores";
-	import WordShuffler from '$lib/word-shuffler';
-    import Lightbox from "$lib/Lightbox.svelte";
-	import Nav from '$lib/nav/Nav.svelte';
+    import { photomode } from "#lib/stores.js";
+	import WordShuffler from '#lib/word-shuffler.js';
+    import Lightbox from "#lib/Lightbox.svelte";
+	import Nav from '#lib/nav/Nav.svelte';
 
 	let { children } = $props();
 

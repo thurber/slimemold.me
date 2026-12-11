@@ -1,7 +1,7 @@
 <script>
     import { page } from '$app/state';
     import { fade } from "svelte/transition";
-    import { base } from "$app/paths";
+    import { resolve } from "$app/paths";
     import { photomode } from "./stores";
     let lightboxphoto = page.url.hash.substring(1);
 </script>
@@ -31,7 +31,10 @@
                 <div class={l.class}>
                     <img
                         alt="{lightboxphoto} {$photomode}"
-                        src="{base}/img/{$photomode}/lg/{lightboxphoto}.webp"
+                        src={resolve('/img/[mode]/lg/[image].webp', {
+                            mode: $photomode,
+                            image: lightboxphoto,
+                        })}
                         class="object-contain w-full h-full object-right"
                     />
                 </div>

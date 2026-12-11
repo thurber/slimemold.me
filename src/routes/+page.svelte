@@ -1,6 +1,6 @@
 <script>
 
-    import Gallery from "$lib/gallery/Gallery.svelte";
+    import Gallery from "#lib/gallery/Gallery.svelte";
 
 </script>
 

@@ -1,13 +1,13 @@
 <script>
     import { DateTime } from "luxon";
-    import { base } from "$app/paths";
-    import { photomode } from "$lib/stores";
+    import { resolve } from "$app/paths";
+    import { photomode } from "#lib/stores.js";
     import { fade } from "svelte/transition";
-    import Flipper from "$lib/Flipper.svelte";
-    import Contact from "$lib/Contact.svelte";
-    import photos from "$lib/photos.json";
-    import details from "$lib/details";
-    import { PUBLIC_LAST_UPDATED } from '$env/static/public';
+    import Flipper from "#lib/Flipper.svelte";
+    import Contact from "#lib/Contact.svelte";
+    import photos from "#lib/photos.json";
+    import details from "#lib/details.js";
+    import { PUBLIC_LAST_UPDATED } from '$app/env/public';
 
     const lastUpdated = DateTime.fromISO(
         PUBLIC_LAST_UPDATED
@@ -34,7 +34,7 @@
     let sortMethod = $state('random');
 
     const sortPhotos = (how) => {
-        if ((how!==sortMethod) || (how==='random')) {
+        if (how !== sortMethod || how === 'random') {
             sortMethod = how;
             sortedPhotos = [];
             setTimeout(() => {
@@ -117,15 +117,18 @@
                             w-full h-full object-cover bg-black
                             border-2 border-slime/25 cursor-pointer p-0.5
                         "
-                        href='#{p}'
+                        href="#{p}"
                     >
                         <img
                             loading="lazy"
                             class="
                                 w-full h-full object-cover
                             "
-                            src="{base}/img/{$photomode}/sm/{p}.webp"
-                            alt="{p}"
+                            src={resolve('/img/[mode]/sm/[image].webp', {
+                                mode: $photomode,
+                                image: p,
+                            })}
+                            alt={p}
                         />
                     </a>
                 </Flipper>

@@ -2,11 +2,11 @@
 
     import { fade } from "svelte/transition";
 
-    import Flipper from "$lib/Flipper.svelte";
-    import Contact from "$lib/Contact.svelte";
+    import Flipper from "#lib/Flipper.svelte";
+    import Contact from "#lib/Contact.svelte";
 
-    import meSlime from "$lib/img/cyberslime-tbterracotta.jpg";
-    import me from "$lib/img/tbterracotta.jpg";
+    import meSlime from "#lib/img/cyberslime-tbterracotta.jpg";
+    import me from "#lib/img/tbterracotta.jpg";
 
     let terracottaSwapped = $state(true);
 

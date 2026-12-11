@@ -2,10 +2,10 @@
     import { page } from '$app/state';
 
     import { DateTime } from "luxon";
-    import { base } from "$app/paths";
+    import { resolve } from "$app/paths";
     import { fade } from "svelte/transition";
-    import { photomode } from "$lib/stores";
-    import details from "$lib/details";
+    import { photomode } from "#lib/stores.js";
+    import details from "#lib/details.js";
     import Flipper from "./Flipper.svelte";
     import Purchase from "./Purchase.svelte";
 
@@ -31,16 +31,16 @@
             if (imgNaturalWidth >= imgNaturalHeight) {
                 w = screenWidth - buttonWidth - 2*padding - 3;
                 h = w * (imgNaturalHeight / imgNaturalWidth);
-                if (h > (screenHeight - 2*padding - 2)) {
-                    h = screenHeight - 2*padding - 2;
+                if (h > screenHeight - 2 * padding - 2) {
+                    h = screenHeight - 2 * padding - 2;
                     w = h * (imgNaturalWidth / imgNaturalHeight);
                 }
             }
             else {
                 h = screenHeight - 2*padding - 2;
                 w = h * (imgNaturalWidth / imgNaturalHeight);
-                if (w > (screenWidth - buttonWidth - 2*padding - 3)) {
-                    w = screenWidth - buttonWidth - 2*padding - 3;
+                if (w > screenWidth - buttonWidth - 2 * padding - 3) {
+                    w = screenWidth - buttonWidth - 2 * padding - 3;
                     h = w * (imgNaturalHeight / imgNaturalWidth);
                 }
             }
@@ -57,7 +57,7 @@
 
     $effect(() => {
         if (screenWidth && screenHeight) {
-            if ((screenWidth < 400) || (screenWidth < 400)) {
+            if (screenWidth < 400 || screenWidth < 400) {
                 buttonWidth = 48;
                 padding = 4;
             }
@@ -77,7 +77,7 @@
                     icon: 'icon-[pixel--info-circle]',
                     label: 'info',
                     disabled: !details[lightboxphoto],
-                    onclick: e => {
+                    onclick: (e) => {
                         showInfo = !showInfo;
                         showPrint = false;
                         e.stopPropagation();
@@ -87,7 +87,7 @@
                     icon: 'icon-[streamline-pixel--business-money-coin-currency]',
                     label: 'print',
                     disabled: false,
-                    onclick: e => {
+                    onclick: (e) => {
                         showPrint = !showPrint;
                         showInfo = false;
                         e.stopPropagation();
@@ -127,8 +127,12 @@
         <div
             class="relative flex flex-row items-center justify-center"
             style="padding-right:{buttonWidth}px;"
-            onclick={e => { e.stopPropagation() }}
-            onkeypress={e => { e.stopPropagation() }}
+            onclick={(e) => {
+                e.stopPropagation();
+            }}
+            onkeypress={(e) => {
+                e.stopPropagation();
+            }}
             aria-label="o"
             role="button"
             tabindex={-1}
@@ -143,7 +147,10 @@
                     bind:naturalWidth={imgNaturalWidth}
                     bind:naturalHeight={imgNaturalHeight}
                     alt="{lightboxphoto} {$photomode}"
-                    src="{base}/img/{$photomode}/lg/{lightboxphoto}.webp"
+                    src={resolve('/img/[mode]/lg/[image].webp', {
+                        mode: $photomode,
+                        image: lightboxphoto
+                    })}
                     class="object-contain w-full h-full"
                 />
                 {#snippet bside()}

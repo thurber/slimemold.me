@@ -2,11 +2,11 @@
 
     import { fade } from "svelte/transition";
 
-    import Flipper from "$lib/Flipper.svelte";
-    import Contact from "$lib/Contact.svelte";
+    import Flipper from "#lib/Flipper.svelte";
+    import Contact from "#lib/Contact.svelte";
 
-    import printsPicSlime from "$lib/img/dyesub_slimed.jpg";
-    import printsPic from "$lib/img/dyesub.jpg";
+    import printsPicSlime from "#lib/img/dyesub_slimed.jpg";
+    import printsPic from "#lib/img/dyesub.jpg";
 
     let printSwapped = $state(true);
 
