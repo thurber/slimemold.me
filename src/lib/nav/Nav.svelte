@@ -5,7 +5,8 @@
     const routes = [
         {name: 'about', route: '/about'},
         {name: 'gallery', route: '/'},
-        {name: 'print services', route: '/dyesub'},
+        {name: 'prints', route: '/dyesub'},
+        {name: 'tools', route: '/tools'}
     ];
 
 </script>
@@ -24,7 +25,7 @@
                 href={r.route===page.url.pathname ? undefined : r.route}
                 aria-disabled={r.route===page.url.pathname}
                 class="
-                    text-center w-28 sm:w-32 md:w-48
+                    text-center w-18 sm:w-32 md:w-48
                     {r.route===page.url.pathname
                         ? 'uppercase moldy text-[#18ea1ccc] text-xs sm:text-sm md:text-base lg:text-lg'
                         : 'text-[#18ea1c77] text-xs md:text-sm lg:text-base italic hover:text-slime'

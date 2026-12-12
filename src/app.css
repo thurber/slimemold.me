@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 @plugin "@iconify/tailwind4";
 
+* {
+    color-scheme: dark;
+}
 
 @theme inline {
 
